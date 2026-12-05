@@ -1,15 +1,15 @@
 {
-  "ts": "2026-12-05T03:49:36.234Z",
+  "ts": "2026-12-05T12:39:40.407Z",
   "games": [
     {
       "sport": "soccer",
       "league": "eng.1",
       "id": "401879213",
       "shortName": "LIV @ CHE",
-      "status": "STATUS_SCHEDULED",
-      "state": "PRE",
-      "period": null,
-      "clock": "0'",
+      "status": "STATUS_FIRST_HALF",
+      "state": "IN",
+      "period": 1,
+      "clock": "9'",
       "start": "2026-12-05T12:30Z",
       "teams": [
         {
