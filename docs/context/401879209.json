@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-06T09:30:53.679Z",
+  "ts": "2026-12-06T18:05:06.286Z",
   "sport": "soccer",
   "league": "eng.1",
   "eventId": "401879209",
@@ -7,10 +7,24 @@
     "down": null,
     "distance": null,
     "yardline": null,
-    "quarter": null,
-    "clock_secs": null,
+    "quarter": 2,
+    "clock_secs": 4620,
     "score_diff": 0,
-    "recent_gains": [],
-    "recent_clock": []
+    "recent_gains": [
+      0,
+      0,
+      0,
+      0,
+      30,
+      0
+    ],
+    "recent_clock": [
+      1200,
+      1200,
+      1260,
+      1260,
+      1260,
+      1260
+    ]
   }
 }
