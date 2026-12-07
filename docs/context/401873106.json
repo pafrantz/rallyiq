@@ -1,16 +1,30 @@
 {
-  "ts": "2026-12-06T18:05:06.694Z",
+  "ts": "2026-12-07T00:04:35.763Z",
   "sport": "football",
   "league": "nfl",
   "eventId": "401873106",
   "context": {
-    "down": null,
-    "distance": null,
-    "yardline": null,
-    "quarter": null,
-    "clock_secs": null,
-    "score_diff": 0,
-    "recent_gains": [],
-    "recent_clock": []
+    "down": 0,
+    "distance": 0,
+    "yardline": 35,
+    "quarter": 4,
+    "clock_secs": 549,
+    "score_diff": 19,
+    "recent_gains": [
+      0,
+      4,
+      0,
+      0,
+      31,
+      22
+    ],
+    "recent_clock": [
+      605,
+      602,
+      562,
+      554,
+      554,
+      554
+    ]
   }
 }
