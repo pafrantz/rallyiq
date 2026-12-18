@@ -1,33 +1,6 @@
 {
-  "ts": "2026-12-18T02:42:24.913Z",
+  "ts": "2026-12-18T08:45:39.893Z",
   "games": [
-    {
-      "sport": "football",
-      "league": "nfl",
-      "id": "401873124",
-      "shortName": "SF @ LAC",
-      "status": "STATUS_IN_PROGRESS",
-      "state": "IN",
-      "period": 2,
-      "clock": "0:24",
-      "start": "2026-12-18T01:15Z",
-      "teams": [
-        {
-          "id": "24",
-          "homeAway": "home",
-          "abbreviation": "LAC",
-          "displayName": "Los Angeles Chargers",
-          "score": 7
-        },
-        {
-          "id": "25",
-          "homeAway": "away",
-          "abbreviation": "SF",
-          "displayName": "San Francisco 49ers",
-          "score": 21
-        }
-      ]
-    },
     {
       "sport": "soccer",
       "league": "eng.1",
