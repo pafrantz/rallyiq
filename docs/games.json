@@ -1,15 +1,15 @@
 {
-  "ts": "2026-12-19T07:28:47.662Z",
+  "ts": "2026-12-19T13:28:01.784Z",
   "games": [
     {
       "sport": "soccer",
       "league": "eng.1",
       "id": "401879203",
       "shortName": "NEW @ BRE",
-      "status": "STATUS_SCHEDULED",
-      "state": "PRE",
-      "period": null,
-      "clock": "0'",
+      "status": "STATUS_HALFTIME",
+      "state": "IN",
+      "period": 1,
+      "clock": "45'+6'",
       "start": "2026-12-19T12:30Z",
       "teams": [
         {
@@ -17,14 +17,14 @@
           "homeAway": "home",
           "abbreviation": "BRE",
           "displayName": "Brentford",
-          "score": 0
+          "score": 1
         },
         {
           "id": "361",
           "homeAway": "away",
           "abbreviation": "NEW",
           "displayName": "Newcastle United",
-          "score": 0
+          "score": 1
         }
       ]
     },
