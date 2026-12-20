@@ -1,33 +1,6 @@
 {
-  "ts": "2026-12-20T01:58:34.439Z",
+  "ts": "2026-12-20T07:29:58.266Z",
   "games": [
-    {
-      "sport": "football",
-      "league": "nfl",
-      "id": "401873126",
-      "shortName": "CHI @ BUF",
-      "status": "STATUS_IN_PROGRESS",
-      "state": "IN",
-      "period": 1,
-      "clock": "1:56",
-      "start": "2026-12-20T01:20Z",
-      "teams": [
-        {
-          "id": "2",
-          "homeAway": "home",
-          "abbreviation": "BUF",
-          "displayName": "Buffalo Bills",
-          "score": 6
-        },
-        {
-          "id": "3",
-          "homeAway": "away",
-          "abbreviation": "CHI",
-          "displayName": "Chicago Bears",
-          "score": 14
-        }
-      ]
-    },
     {
       "sport": "football",
       "league": "nfl",
