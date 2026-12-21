@@ -1,30 +1,30 @@
 {
-  "ts": "2026-12-21T02:49:30.520Z",
+  "ts": "2026-12-21T09:45:56.141Z",
   "games": [
     {
-      "sport": "football",
-      "league": "nfl",
-      "id": "401873138",
-      "shortName": "DET @ MIN",
-      "status": "STATUS_HALFTIME",
-      "state": "IN",
-      "period": 2,
-      "clock": "0:00",
-      "start": "2026-12-21T01:20Z",
+      "sport": "soccer",
+      "league": "eng.1",
+      "id": "401879202",
+      "shortName": "AVL @ CHE",
+      "status": "STATUS_SCHEDULED",
+      "state": "PRE",
+      "period": null,
+      "clock": "0'",
+      "start": "2026-12-21T20:00Z",
       "teams": [
         {
-          "id": "16",
+          "id": "363",
           "homeAway": "home",
-          "abbreviation": "MIN",
-          "displayName": "Minnesota Vikings",
-          "score": 10
+          "abbreviation": "CHE",
+          "displayName": "Chelsea",
+          "score": 0
         },
         {
-          "id": "8",
+          "id": "362",
           "homeAway": "away",
-          "abbreviation": "DET",
-          "displayName": "Detroit Lions",
-          "score": 10
+          "abbreviation": "AVL",
+          "displayName": "Aston Villa",
+          "score": 0
         }
       ]
     },
