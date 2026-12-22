@@ -1,32 +1,4 @@
 {
-  "ts": "2026-12-22T01:42:41.444Z",
-  "games": [
-    {
-      "sport": "football",
-      "league": "nfl",
-      "id": "401873139",
-      "shortName": "NE @ KC",
-      "status": "STATUS_IN_PROGRESS",
-      "state": "IN",
-      "period": 1,
-      "clock": "4:08",
-      "start": "2026-12-22T01:15Z",
-      "teams": [
-        {
-          "id": "12",
-          "homeAway": "home",
-          "abbreviation": "KC",
-          "displayName": "Kansas City Chiefs",
-          "score": 7
-        },
-        {
-          "id": "17",
-          "homeAway": "away",
-          "abbreviation": "NE",
-          "displayName": "New England Patriots",
-          "score": 7
-        }
-      ]
-    }
-  ]
+  "ts": "2026-12-22T07:56:37.237Z",
+  "games": []
 }
