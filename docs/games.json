@@ -1,33 +1,6 @@
 {
-  "ts": "2026-12-26T01:27:08.650Z",
+  "ts": "2026-12-26T07:30:01.522Z",
   "games": [
-    {
-      "sport": "football",
-      "league": "nfl",
-      "id": "401873143",
-      "shortName": "LAR @ SEA",
-      "status": "STATUS_IN_PROGRESS",
-      "state": "IN",
-      "period": 1,
-      "clock": "8:02",
-      "start": "2026-12-26T01:15Z",
-      "teams": [
-        {
-          "id": "26",
-          "homeAway": "home",
-          "abbreviation": "SEA",
-          "displayName": "Seattle Seahawks",
-          "score": 0
-        },
-        {
-          "id": "14",
-          "homeAway": "away",
-          "abbreviation": "LAR",
-          "displayName": "Los Angeles Rams",
-          "score": 7
-        }
-      ]
-    },
     {
       "sport": "soccer",
       "league": "eng.1",
