@@ -1,69 +1,15 @@
 {
-  "ts": "2026-12-27T22:50:49.400Z",
+  "ts": "2026-12-28T02:25:27.196Z",
   "games": [
-    {
-      "sport": "football",
-      "league": "nfl",
-      "id": "401873152",
-      "shortName": "TEN @ LV",
-      "status": "STATUS_IN_PROGRESS",
-      "state": "IN",
-      "period": 3,
-      "clock": "10:09",
-      "start": "2026-12-27T21:05Z",
-      "teams": [
-        {
-          "id": "13",
-          "homeAway": "home",
-          "abbreviation": "LV",
-          "displayName": "Las Vegas Raiders",
-          "score": 13
-        },
-        {
-          "id": "10",
-          "homeAway": "away",
-          "abbreviation": "TEN",
-          "displayName": "Tennessee Titans",
-          "score": 0
-        }
-      ]
-    },
-    {
-      "sport": "football",
-      "league": "nfl",
-      "id": "401873153",
-      "shortName": "SF @ KC",
-      "status": "STATUS_HALFTIME",
-      "state": "IN",
-      "period": 2,
-      "clock": "0:00",
-      "start": "2026-12-27T21:25Z",
-      "teams": [
-        {
-          "id": "12",
-          "homeAway": "home",
-          "abbreviation": "KC",
-          "displayName": "Kansas City Chiefs",
-          "score": 6
-        },
-        {
-          "id": "25",
-          "homeAway": "away",
-          "abbreviation": "SF",
-          "displayName": "San Francisco 49ers",
-          "score": 6
-        }
-      ]
-    },
     {
       "sport": "football",
       "league": "nfl",
       "id": "401873154",
       "shortName": "JAX @ DAL",
-      "status": "STATUS_SCHEDULED",
-      "state": "PRE",
-      "period": 0,
-      "clock": "0:00",
+      "status": "STATUS_IN_PROGRESS",
+      "state": "IN",
+      "period": 2,
+      "clock": "7:42",
       "start": "2026-12-28T01:20Z",
       "teams": [
         {
@@ -71,14 +17,14 @@
           "homeAway": "home",
           "abbreviation": "DAL",
           "displayName": "Dallas Cowboys",
-          "score": 0
+          "score": 3
         },
         {
           "id": "30",
           "homeAway": "away",
           "abbreviation": "JAX",
           "displayName": "Jacksonville Jaguars",
-          "score": 0
+          "score": 14
         }
       ]
     },
