@@ -1,33 +1,6 @@
 {
-  "ts": "2026-12-28T02:25:27.196Z",
+  "ts": "2026-12-28T09:59:27.884Z",
   "games": [
-    {
-      "sport": "football",
-      "league": "nfl",
-      "id": "401873154",
-      "shortName": "JAX @ DAL",
-      "status": "STATUS_IN_PROGRESS",
-      "state": "IN",
-      "period": 2,
-      "clock": "7:42",
-      "start": "2026-12-28T01:20Z",
-      "teams": [
-        {
-          "id": "6",
-          "homeAway": "home",
-          "abbreviation": "DAL",
-          "displayName": "Dallas Cowboys",
-          "score": 3
-        },
-        {
-          "id": "30",
-          "homeAway": "away",
-          "abbreviation": "JAX",
-          "displayName": "Jacksonville Jaguars",
-          "score": 14
-        }
-      ]
-    },
     {
       "sport": "football",
       "league": "nfl",
@@ -51,6 +24,87 @@
           "homeAway": "away",
           "abbreviation": "NYG",
           "displayName": "New York Giants",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "sport": "soccer",
+      "league": "eng.1",
+      "id": "401879190",
+      "shortName": "LEE @ HUL",
+      "status": "STATUS_SCHEDULED",
+      "state": "PRE",
+      "period": null,
+      "clock": "0'",
+      "start": "2026-12-29T19:30Z",
+      "teams": [
+        {
+          "id": "306",
+          "homeAway": "home",
+          "abbreviation": "HUL",
+          "displayName": "Hull City",
+          "score": 0
+        },
+        {
+          "id": "357",
+          "homeAway": "away",
+          "abbreviation": "LEE",
+          "displayName": "Leeds United",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "sport": "soccer",
+      "league": "eng.1",
+      "id": "401879186",
+      "shortName": "BHA @ TOT",
+      "status": "STATUS_SCHEDULED",
+      "state": "PRE",
+      "period": null,
+      "clock": "0'",
+      "start": "2026-12-29T19:30Z",
+      "teams": [
+        {
+          "id": "367",
+          "homeAway": "home",
+          "abbreviation": "TOT",
+          "displayName": "Tottenham Hotspur",
+          "score": 0
+        },
+        {
+          "id": "331",
+          "homeAway": "away",
+          "abbreviation": "BHA",
+          "displayName": "Brighton & Hove Albion",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "sport": "soccer",
+      "league": "eng.1",
+      "id": "401879192",
+      "shortName": "MNC @ EVE",
+      "status": "STATUS_SCHEDULED",
+      "state": "PRE",
+      "period": null,
+      "clock": "0'",
+      "start": "2026-12-29T20:15Z",
+      "teams": [
+        {
+          "id": "368",
+          "homeAway": "home",
+          "abbreviation": "EVE",
+          "displayName": "Everton",
+          "score": 0
+        },
+        {
+          "id": "382",
+          "homeAway": "away",
+          "abbreviation": "MNC",
+          "displayName": "Manchester City",
           "score": 0
         }
       ]
