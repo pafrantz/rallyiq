@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-31T03:55:08.673Z",
+  "ts": "2026-12-31T11:40:46.357Z",
   "games": [
     {
       "sport": "football",
@@ -24,6 +24,33 @@
           "homeAway": "away",
           "abbreviation": "BAL",
           "displayName": "Baltimore Ravens",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "sport": "soccer",
+      "league": "eng.1",
+      "id": "401879182",
+      "shortName": "EVE @ LEE",
+      "status": "STATUS_SCHEDULED",
+      "state": "PRE",
+      "period": null,
+      "clock": "0'",
+      "start": "2027-01-01T20:00Z",
+      "teams": [
+        {
+          "id": "357",
+          "homeAway": "home",
+          "abbreviation": "LEE",
+          "displayName": "Leeds United",
+          "score": 0
+        },
+        {
+          "id": "368",
+          "homeAway": "away",
+          "abbreviation": "EVE",
+          "displayName": "Everton",
           "score": 0
         }
       ]
