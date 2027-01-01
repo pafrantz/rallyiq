@@ -1,33 +1,6 @@
 {
-  "ts": "2026-12-31T23:58:20.283Z",
+  "ts": "2027-01-01T05:00:41.929Z",
   "games": [
-    {
-      "sport": "football",
-      "league": "nfl",
-      "id": "401873156",
-      "shortName": "BAL @ CIN",
-      "status": "STATUS_SCHEDULED",
-      "state": "PRE",
-      "period": 0,
-      "clock": "0:00",
-      "start": "2027-01-01T01:15Z",
-      "teams": [
-        {
-          "id": "4",
-          "homeAway": "home",
-          "abbreviation": "CIN",
-          "displayName": "Cincinnati Bengals",
-          "score": 0
-        },
-        {
-          "id": "33",
-          "homeAway": "away",
-          "abbreviation": "BAL",
-          "displayName": "Baltimore Ravens",
-          "score": 0
-        }
-      ]
-    },
     {
       "sport": "soccer",
       "league": "eng.1",
