@@ -1,15 +1,15 @@
 {
-  "ts": "2027-01-01T13:26:15.800Z",
+  "ts": "2027-01-01T20:56:29.108Z",
   "games": [
     {
       "sport": "soccer",
       "league": "eng.1",
       "id": "401879182",
       "shortName": "EVE @ LEE",
-      "status": "STATUS_SCHEDULED",
-      "state": "PRE",
-      "period": null,
-      "clock": "0'",
+      "status": "STATUS_HALFTIME",
+      "state": "IN",
+      "period": 1,
+      "clock": "45'+4'",
       "start": "2027-01-01T20:00Z",
       "teams": [
         {
@@ -17,7 +17,7 @@
           "homeAway": "home",
           "abbreviation": "LEE",
           "displayName": "Leeds United",
-          "score": 0
+          "score": 3
         },
         {
           "id": "368",
